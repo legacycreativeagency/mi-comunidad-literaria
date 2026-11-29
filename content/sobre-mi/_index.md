@@ -2,7 +2,6 @@
 title: "Sobre el Autor"
 ---
 
-## Sobre el Autor
 
 **Jonathan Rafael Matute Pérez**, conocido literariamente como **Jonathan Matute**, es un escritor novelista y comunicador social con **10 años de trayectoria**, cuya obra se enmarca dentro de la narrativa juvenil, el drama humano y la superación personal. A lo largo de una década dedicada a las letras, ha consolidado una voz propia caracterizada por la sensibilidad emocional, la cercanía y la capacidad de convertir las vivencias cotidianas en relatos que dejan huella.
 
